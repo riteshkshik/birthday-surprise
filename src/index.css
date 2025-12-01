@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-space: #050505;
+  --font-sans: 'Inter', 'sans-serif';
+}
+
+@layer base {
+  body {
+    @apply bg-space text-white overflow-hidden m-0 p-0 w-full h-full;
+  }
+
+  #root {
+    @apply w-full h-full;
+  }
+}
+
+/* Custom scrollbar hide if needed */
+::-webkit-scrollbar {
+  display: none;
+}
